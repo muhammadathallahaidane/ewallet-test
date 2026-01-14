@@ -16,7 +16,7 @@ Ikuti langkah-langkah berikut untuk menjalankan aplikasi di local machine Anda.
 ### 1. Clone Repository
 ```bash
 git clone https://github.com/muhammadathallahaidane/ewallet-test
-cd ewallet-test
+cd ke direktori tempat anda clone (misal ewallet-test)
 ```
 
 ### 2. Setup Database
